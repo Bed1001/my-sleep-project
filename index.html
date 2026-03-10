@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Значение сна — Лилия Дорохова</title>
+    <style>
+        :root {
+            --bg: #0b0e14;
+            --accent: #7c3aed;
+            --text: #e6edf3;
+            --card-bg: #161b22;
+            --success: #10b981;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Шапка */
+        .hero {
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1508962914676-134849a727f0?q=80&w=2070') center/cover;
+            border-bottom: 4px solid var(--accent);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .intro-text {
+            font-size: 1.25rem;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #cbd5e1;
+            padding: 30px;
+            background: rgba(124, 58, 237, 0.05);
+            border-radius: 15px;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+        }
+
+        h2 {
+            color: var(--accent);
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        /* Сетка рекомендаций */
+        .rules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .rule-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #30363d;
+            display: flex;
+            flex-direction: column;
+            transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .rule-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+        }
+
+        .rule-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #21262d; /* Фон на случай долгой загрузки */
+        }
+
+        .rule-content {
+            padding: 25px;
+            flex-grow: 1;
+        }
+
+        .rule-content b {
+            color: var(--accent);
+            display: block;
+            margin-bottom: 12px;
+            font-size: 1.15rem;
+        }
+
+        .rule-content p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: #acb1b8;
+            line-height: 1.5;
+        }
+
+        /* Чек-лист */
+        .checklist-container {
+            background: #1e1b4b;
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid var(--accent);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+        }
+
+        .check-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin-bottom: 12px;
+            background: rgba(0,0,0,0.2);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .check-item:hover {
+            background: rgba(124, 58, 237, 0.1);
+        }
+
+        .check-item input {
+            width: 22px;
+            height: 22px;
+            margin-right: 18px;
+            accent-color: var(--accent);
+        }
+
+        #final-msg {
+            display: none;
+            text-align: center;
+            padding: 20px;
+            margin-top: 25px;
+            background: var(--success);
+            color: white;
+            border-radius: 10px;
+            font-weight: bold;
+            animation: slideIn 0.4s ease-out;
+        }
+
+        @keyframes slideIn {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            color: #8b949e;
+            background: #020617;
+            font-size: 0.95rem;
+            border-top: 1px solid #161b22;
+        }
+
+        @media (max-width: 600px) {
+            .rules-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div>
+            <h1 style="font-size: 2.2rem; margin: 0; letter-spacing: 2px;">ЗНАЧЕНИЕ СНА В ЖИЗНИ ЧЕЛОВЕКА</h1>
+            <p style="opacity: 0.7; text-transform: uppercase; margin-top: 5px;">Цифровой продукт к итоговому проекту</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="intro-text">
+            Регулярный и качественный сон является базовым фактором сохранения здоровья. Полноценный ночной отдых явля­ется фундаментальным физиологическим процессом, без которого невозможна корректная работа всех систем челове­ческого организма.
+        </div>
+
+        <h2>Рекомендации по улучшению качества сна</h2>
+        
+        <div class="rules-grid">
+            <div class="rule-card">
+                <img src="https://images.unsplash.com/photo-1495364141860-b0d03eccd065?auto=format&fit=crop&q=80&w=800" class="rule-image" alt="График">
+                <div class="rule-content">
+                    <b>1. Соблюдайте регулярный график</b>
+                    <p>Ложитесь и вставайте в одно и то же время даже в выходные — это стабилизирует циркадианные ритмы.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <img src="https://images.unsplash.com/photo-1563223552-30d01fda3ead?auto=format&fit=crop&q=80&w=800" class="rule-image" alt="Хронотип">
+                <div class="rule-content">
+                    <b>2. Индивидуальный хронотип</b>
+                    <p>Опирайтесь на свой хронотип: подстраивайте время сна под свои биологические предпочтения, но сохраняйте постоянство.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <img src="https://images.unsplash.com/photo-1544640808-32ca72ac7f37?auto=format&fit=crop&q=80&w=800" class="rule-image" alt="Ритуал">
+                <div class="rule-content">
+                    <b>3. Подготовьте ритуал перед сном</b>
+                    <p>За 30–60 минут: спокойные активности — чтение, релаксация, дыхательные упражнения; избегайте умственной перегрузки.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800" class="rule-image" alt="Свет">
+                <div class="rule-content">
+                    <b>4. Ограничение синего света</b>
+                    <p>Ограничьте экспозицию яркого света вечером: выключайте экраны или используйте режимы приглушённого света за 1–2 часа до сна.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=800" class="rule-image" alt="Стимуляторы">
+                <div class="rule-content">
+                    <b>5. Контролируйте стимуляторы</b>
+                    <p>Избегайте кофеина и никотина за 6–8 часов до сна; ограничьте алкоголь — он фрагментирует и нарушает структуру сна.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&q=80&w=800" class="rule-image" alt="Спальня">
+                <div class="rule-content">
+                    <b>6. Оптимизируйте спальню</b>
+                    <p>Обеспечьте темноту, температуру 16–19 °C (индивидуально), минимальный шум, выберите комфортный матрас и подушку.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=800" class="rule-image" alt="Спорт">
+                <div class="rule-content">
+                    <b>7. Физическая активность</b>
+                    <p>Поддерживайте регулярную активность днём; при этом избегайте интенсивных тренировок непосредственно перед сном.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=800" class="rule-image" alt="Питание">
+                <div class="rule-content">
+                    <b>8. Следите за питанием</b>
+                    <p>Лёгкий ужин минимум за 2–3 часа до сна; старайтесь избегать тяжёлой, жирной и острой пищи в вечернее время.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <img src="https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?auto=format&fit=crop&q=80&w=800" class="rule-image" alt="Дневной сон">
+                <div class="rule-content">
+                    <b>9. Дневная сонливость</b>
+                    <p>Управляйте дневным сном: короткие периоды ≤20–30 минут до середины дня; длинные сны могут разрушить ночной отдых.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <img src="https://images.unsplash.com/photo-1523192193543-6e7296d960e4?auto=format&fit=crop&q=80&w=800" class="rule-image" alt="Кровать">
+                <div class="rule-content">
+                    <b>10. Использование кровати</b>
+                    <p>Избегайте «пережигания» времени: используйте кровать только для сна. При бессоннице встаньте и займитесь чем-то спокойным.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="checklist-container">
+            <h3>Интерактив: План подготовки к здоровому сну</h3>
+            <p style="color: #a5b4fc; margin-bottom: 25px;">Отметьте пункты, которые вы планируете соблюдать сегодня:</p>
+            
+            <label class="check-item"><input type="checkbox" onchange="checkAll()"> Буду ложиться и вставать в одно и то же время</label>
+            <label class="check-item"><input type="checkbox" onchange="checkAll()"> Отложу гаджеты за час до сна</label>
+            <label class="check-item"><input type="checkbox" onchange="checkAll()"> Обеспечу в комнате прохладу и тишину</label>
+            <label class="check-item"><input type="checkbox" onchange="checkAll()"> Не буду употреблять кофеин во второй половине дня</label>
+
+            <div id="final-msg">🌙 Ваш план на сегодня готов! Желаем вам крепкого и здорового сна.</div>
+        </div>
+    </div>
+
+    <footer>
+        МБОУ СОШ р.п. Корфовский имени Героя РФ подполковника И.В. Маслова<br>
+        Индивидуальный проект • Выполнила: Дорохова Лилия, 11 класс • 2026 год
+    </footer>
+
+    <script>
+        function checkAll() {
+            const boxes = document.querySelectorAll('input[type="checkbox"]');
+            const checked = document.querySelectorAll('input[type="checkbox"]:checked');
+            const msg = document.getElementById('final-msg');
+            msg.style.display = (boxes.length === checked.length) ? 'block' : 'none';
+        }
+    </script>
+</body>
+</html>
